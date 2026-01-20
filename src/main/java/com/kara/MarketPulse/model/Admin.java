@@ -1,4 +1,4 @@
-package com.kara.Marketplace.model;
+package com.kara.MarketPulse.model;
 
 
 import lombok.experimental.SuperBuilder;

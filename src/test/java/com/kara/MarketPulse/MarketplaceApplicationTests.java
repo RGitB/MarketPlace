@@ -1,4 +1,4 @@
-package com.kara.Marketplace;
+package com.kara.MarketPulse;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

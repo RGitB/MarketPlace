@@ -1,8 +1,8 @@
-package com.kara.Marketplace;
+package com.kara.MarketPulse;
 
-import com.kara.Marketplace.dao.UserDao;
-import com.kara.Marketplace.model.Admin;
-import com.kara.Marketplace.model.BaseUser;
+import com.kara.MarketPulse.dao.UserDao;
+import com.kara.MarketPulse.model.Admin;
+import com.kara.MarketPulse.model.BaseUser;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -11,11 +11,11 @@ import org.springframework.context.annotation.Bean;
 import java.util.Map;
 
 @SpringBootApplication
-public class MarketplaceApplication {
+public class MarketPulseApplication {
 
 
     public static void main(String[] args) {
-        SpringApplication.run(MarketplaceApplication.class, args);
+        SpringApplication.run(MarketPulseApplication.class, args);
     }
 
     @Bean

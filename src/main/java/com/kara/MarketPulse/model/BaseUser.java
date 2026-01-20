@@ -1,4 +1,4 @@
-package com.kara.Marketplace.model;
+package com.kara.MarketPulse.model;
 
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;

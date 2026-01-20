@@ -1,4 +1,4 @@
-package com.kara.Marketplace.dao;
+package com.kara.MarketPulse.dao;
 
 
 import lombok.Getter;

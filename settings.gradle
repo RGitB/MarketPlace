@@ -4,4 +4,4 @@ pluginManagement {
 		gradlePluginPortal()
 	}
 }
-rootProject.name = 'Marketplace'
+rootProject.name = 'MarketPulse'

@@ -1,6 +1,6 @@
-package com.kara.Marketplace.dao;
+package com.kara.MarketPulse.dao;
 
-import com.kara.Marketplace.model.BaseUser;
+import com.kara.MarketPulse.model.BaseUser;
 import lombok.Getter;
 import org.springframework.stereotype.Repository;
 import java.util.Map;
